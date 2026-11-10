@@ -13,6 +13,14 @@
     .card{cursor:zoom-in}.price{display:block;color:#172235;font:800 15px Manrope,sans-serif;margin-top:8px}
     .lightbox{display:none;position:fixed;inset:0;z-index:20;background:#09111de8;place-items:center;padding:20px}.lightbox.open{display:grid}.lightbox-dialog{position:relative;width:min(900px,100%);max-height:calc(100vh - 40px);overflow:auto;background:#fff;border-radius:13px;padding:18px}.lightbox-close{position:absolute;right:12px;top:10px;width:36px;height:36px;border:0;border-radius:50%;background:#f0f2f5;color:#26364d;font-size:24px;z-index:2}.lightbox-media{min-height:240px;height:min(64vh,600px);display:grid;place-items:center;background:#f2f4f6;border-radius:9px;overflow:hidden}.lightbox-media img{width:100%;height:100%;object-fit:contain}.lightbox-media svg{width:min(480px,80vw);height:min(480px,60vh)}.lightbox-title{font:800 19px Manrope,sans-serif;margin:14px 0 5px}.lightbox-specs{color:#6f7b8c;font-size:12px}.lightbox-price{font:800 20px Manrope,sans-serif;margin-top:9px}
   </style>
+  <style>
+    /* Keep wheel photos fully visible and centered in both the card and viewer. */
+    .wheel img{width:100%;height:100%;object-fit:contain;object-position:center;padding:8px}
+    .lightbox-media{height:min(68vh,680px);min-height:0;padding:14px;display:flex;align-items:center;justify-content:center}
+    .lightbox-media img{display:block;width:auto;height:auto;max-width:100%;max-height:100%;object-fit:contain;object-position:center}
+    .lightbox-media svg{max-width:100%;max-height:100%}
+    @media(max-width:640px){.lightbox{padding:10px}.lightbox-dialog{width:100%;padding:12px;max-height:calc(100vh - 20px)}.lightbox-media{height:min(58vh,520px);min-height:180px;padding:8px}}
+  </style>
 </head>
 <body>
   <header class="top"><div class="top-inner"><button class="menu" id="menu-btn" aria-label="Informações da loja">☰</button><div class="brand"><span class="brand-mark">◉</span><span>RodaCerta</span></div><span class="site-note">Demonstração · Catálogo de rodas</span></div><div class="menu-panel" id="menu-panel">Prévia de demonstração. Os dados ficam salvos neste navegador.</div></header>
